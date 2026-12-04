@@ -1,0 +1,228 @@
+.cmp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.cmp-header h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: -0.01em;
+}
+
+.cmp-note {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.cmp-versions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.cmp-version h3 {
+  margin: 4px 0;
+}
+
+.cmp-meta {
+  color: var(--color-text-muted);
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.cmp-score {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cmp-score-max {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-faint);
+}
+
+.cmp-block {
+  margin-bottom: 16px;
+}
+
+.cmp-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin: 0 0 12px;
+}
+
+.cmp-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.cmp-metric {
+  margin-bottom: 16px;
+}
+
+.cmp-metric-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.cmp-metric-label {
+  font-weight: 600;
+  flex: 1;
+}
+
+.cmp-metric-values {
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.cmp-track {
+  height: 8px;
+  background: var(--color-border);
+  border-radius: 999px;
+  margin-bottom: 4px;
+  overflow: hidden;
+}
+
+.cmp-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.cmp-fill-base {
+  background: var(--color-text-faint);
+}
+
+.cmp-fill-upd {
+  background: var(--color-primary);
+}
+
+.cmp-delta {
+  font-weight: 700;
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.cmp-delta-big {
+  font-size: 14px;
+  padding: 4px 12px;
+}
+
+.delta-up {
+  color: var(--color-success);
+  background: var(--color-success-bg);
+}
+
+.delta-down {
+  color: var(--color-danger);
+  background: var(--color-danger-bg);
+}
+
+.delta-flat {
+  color: var(--color-text-muted);
+  background: var(--color-border);
+}
+
+.cmp-chip-group {
+  margin-top: 12px;
+}
+
+.cmp-chip-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cmp-chip-count {
+  color: var(--color-text-faint);
+  font-weight: 500;
+}
+
+.cmp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.cmp-chip {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.cmp-chip-added {
+  color: var(--color-success);
+  background: var(--color-success-bg);
+  border-color: var(--color-success);
+}
+
+.cmp-chip-removed {
+  color: var(--color-danger);
+  background: var(--color-danger-bg);
+  border-color: var(--color-danger);
+}
+
+.cmp-chip-same {
+  color: var(--color-text-muted);
+  background: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+.cmp-none {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--color-text-faint);
+}
+
+.cmp-gap-line {
+  margin: 4px 0 0;
+  font-size: 14px;
+}
+
+.cmp-picker {
+  margin-top: 24px;
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cmp-picker label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.cmp-picker select {
+  min-width: 200px;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font: inherit;
+  color: var(--color-text);
+}
+
+.cmp-picker-error {
+  color: var(--color-danger);
+  font-size: 13px;
+}

@@ -1,0 +1,162 @@
+.vd-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 8px 0 20px;
+  flex-wrap: wrap;
+}
+
+.vd-header h1 {
+  font-size: 24px;
+  margin: 0 0 6px;
+  letter-spacing: -0.01em;
+}
+
+.vd-meta {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.vd-final-score {
+  text-align: right;
+}
+
+.vd-final-value {
+  display: block;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+}
+
+.vd-final-label {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.vd-breakdown {
+  margin-bottom: 20px;
+}
+
+.score-bar-row {
+  margin-bottom: 14px;
+}
+.score-bar-row:last-child {
+  margin-bottom: 0;
+}
+
+.score-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.score-bar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--color-bg);
+  overflow: hidden;
+}
+
+.score-bar-fill {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.vd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 720px) {
+  .vd-grid { grid-template-columns: 1fr; }
+}
+
+.vd-stat-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vd-issue-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+}
+
+.vd-block {
+  margin-bottom: 20px;
+}
+
+.vd-gap-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.gap-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.gap-item {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  transition: opacity 0.15s ease, background 0.15s ease;
+}
+
+.gap-item-resolved {
+  background: var(--color-success-bg);
+  opacity: 0.75;
+}
+
+.gap-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.gap-skill {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.gap-item-resolved .gap-skill {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.gap-project {
+  font-size: 13px;
+  color: var(--color-text);
+  margin: 0 0 4px;
+}
+.vd-roadmap-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.vd-roadmap-error {
+  color: #b91c1c;
+  font-size: 0.85rem;
+}

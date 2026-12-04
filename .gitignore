@@ -1,0 +1,22 @@
+@"
+# dependencies and build output
+node_modules/
+frontend/dist/
+backend/target/
+
+# secrets: never commit these
+.env
+*.env
+!.env.example
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# logs and caches
+*.log
+.vite/
+"@ | Set-Content .gitignore

@@ -1,0 +1,50 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: resume-analyzer-backend
+
+  config:
+    # Load .env whether the app starts from backend/ or from the repo root
+    # (IDE run configurations often use the root as the working directory).
+    import:
+      - optional:file:./.env[.properties]
+      - optional:file:./backend/.env[.properties]
+
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/resume_analyzer}
+      # Spring Data MongoDB 4+ no longer creates @Indexed indexes by default. Without this the
+      # unique index on users.email, the userId indexes and the Gemini-cache TTL index are never built.
+      auto-index-creation: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+app:
+  jwt:
+    # Generate a real 256-bit+ secret for production. Never commit a real one.
+    secret: ${JWT_SECRET:}
+    expiration-ms: 86400000  # 24 hours
+
+  gemini:
+    api-key: ${GEMINI_API_KEY:}
+    model: ${GEMINI_MODEL:gemini-3.8-flash}
+    # comma-separated, tried in order if the primary keeps returning 5xx / 404; empty disables
+    fallback-models: ${GEMINI_FALLBACK_MODELS:gemini-3.7-flash,gemini-3.5-flash,gemini-3.1-flash-lite}
+    base-url: https://generativelanguage.googleapis.com/v1beta
+    cache:
+      ttl-seconds: ${GEMINI_CACHE_TTL_SECONDS:3600}   # reuse Gemini replies for identical resume + JD for 1 hour (memory + MongoDB, survives restarts)
+      max-entries: ${GEMINI_CACHE_MAX_ENTRIES:200}
+
+  rate-limit:
+    # per user, applies to /analyze and /versions (POST)
+    max-requests: ${RATE_LIMIT_MAX_REQUESTS:10}
+    window-seconds: ${RATE_LIMIT_WINDOW_SECONDS:600}
+
+  cors:
+    # comma-separated list, e.g. https://app.example.com,https://www.example.com
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:3000}

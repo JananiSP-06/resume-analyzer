@@ -1,0 +1,91 @@
+.dash-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.dash-header h1 {
+  font-size: 24px;
+  margin: 0 0 6px;
+  letter-spacing: -0.01em;
+}
+
+.dash-sub {
+  color: var(--color-text-muted);
+  margin: 0;
+  max-width: 480px;
+  font-size: 14px;
+}
+
+.dash-error {
+  color: var(--color-danger);
+  margin-bottom: 20px;
+}
+
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.stat-max {
+  font-size: 16px;
+  color: var(--color-text-faint);
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.chart-card {
+  margin-bottom: 8px;
+}
+
+.version-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.version-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--color-text);
+  transition: box-shadow 0.15s ease, transform 0.05s ease;
+}
+.version-card:hover {
+  text-decoration: none;
+  box-shadow: var(--shadow-md);
+}
+
+.version-card h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.version-meta {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
